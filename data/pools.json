@@ -1,5 +1,5 @@
 {
- "block": 98588828,
+ "block": 98603396,
  "minDepthUsd": 5000,
  "pools": [
   {
@@ -9,9 +9,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x853Ee4b2A13f8a742d64C8F088bE7bA2131f670d",
-   "amtA": 880498.373114,
-   "amtB": 606.2833268664261,
-   "depthUsd": 880498.373114
+   "amtA": 881893.999886,
+   "amtB": 605.4122583667947,
+   "depthUsd": 881893.999886
   },
   {
    "tokenA": "MAI",
@@ -20,9 +20,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x160532D2536175d65C03B97b0630A9802c274daD",
-   "amtA": 316787.36914002226,
-   "amtB": 316434.120235,
-   "depthUsd": 316434.120235
+   "amtA": 316731.9677539151,
+   "amtB": 316378.970595,
+   "depthUsd": 316378.970595
   },
   {
    "tokenA": "USDC.e",
@@ -31,53 +31,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x2cF7252e74036d1Da831d11089D326296e64a728",
-   "amtA": 299643.257629,
-   "amtB": 299947.298859,
-   "depthUsd": 299643.257629
-  },
-  {
-   "tokenA": "WBTC",
-   "tokenB": "WETH",
-   "venue": "uniV3",
-   "feeLabel": "0.05%",
-   "fee": 500,
-   "pool": "0x50eaEDB835021E4A108B7290636d62E9765cc6d7",
-   "amtA": 3.90059851,
-   "amtB": 379.42776805746973,
-   "depthUsd": 245737.70613
-  },
-  {
-   "tokenA": "USDC.e",
-   "tokenB": "WPOL",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x6e7a5FAFcec6BB1e78bAE2A1F0B612012BF14827",
-   "amtA": 241515.462499,
-   "amtB": 3872216.0312525635,
-   "depthUsd": 241515.462499
-  },
-  {
-   "tokenA": "USDC.e",
-   "tokenB": "USDT",
-   "venue": "uniV3",
-   "feeLabel": "0.01%",
-   "fee": 100,
-   "pool": "0xDaC8A8E6DBf8c690ec6815e0fF03491B2770255D",
-   "amtA": 239597.988756,
-   "amtB": 457977.234397,
-   "depthUsd": 239597.988756
-  },
-  {
-   "tokenA": "USDT",
-   "tokenB": "WPOL",
-   "venue": "uniV3",
-   "feeLabel": "0.05%",
-   "fee": 500,
-   "pool": "0x9B08288C3Be4F62bbf8d1C20Ac9C5e6f9467d8B7",
-   "amtA": 215172.018538,
-   "amtB": 13044796.685632274,
-   "depthUsd": 215172.018538
+   "amtA": 299632.90244,
+   "amtB": 299956.548213,
+   "depthUsd": 299632.90244
   },
   {
    "tokenA": "USDC",
@@ -86,9 +42,53 @@
    "feeLabel": "0.01%",
    "fee": 100,
    "pool": "0x31083a78E11B18e450fd139F9ABEa98CD53181B7",
-   "amtA": 353897.125957,
-   "amtB": 196571.075553,
-   "depthUsd": 196571.075553
+   "amtA": 300440.621882,
+   "amtB": 250304.932306,
+   "depthUsd": 250304.932306
+  },
+  {
+   "tokenA": "USDC.e",
+   "tokenB": "WPOL",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x6e7a5FAFcec6BB1e78bAE2A1F0B612012BF14827",
+   "amtA": 241515.134743,
+   "amtB": 3872517.192134392,
+   "depthUsd": 241515.134743
+  },
+  {
+   "tokenA": "WBTC",
+   "tokenB": "WETH",
+   "venue": "uniV3",
+   "feeLabel": "0.05%",
+   "fee": 500,
+   "pool": "0x50eaEDB835021E4A108B7290636d62E9765cc6d7",
+   "amtA": 3.8084099,
+   "amtB": 382.34020429507297,
+   "depthUsd": 239929.8237
+  },
+  {
+   "tokenA": "USDT",
+   "tokenB": "WPOL",
+   "venue": "uniV3",
+   "feeLabel": "0.05%",
+   "fee": 500,
+   "pool": "0x9B08288C3Be4F62bbf8d1C20Ac9C5e6f9467d8B7",
+   "amtA": 217300.965623,
+   "amtB": 12959014.604929054,
+   "depthUsd": 217300.965623
+  },
+  {
+   "tokenA": "USDC.e",
+   "tokenB": "USDT",
+   "venue": "uniV3",
+   "feeLabel": "0.01%",
+   "fee": 100,
+   "pool": "0xDaC8A8E6DBf8c690ec6815e0fF03491B2770255D",
+   "amtA": 202649.007581,
+   "amtB": 494993.672491,
+   "depthUsd": 202649.007581
   },
   {
    "tokenA": "WETH",
@@ -97,9 +97,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xadbF1854e5883eB8aa7BAf50705338739e558E5b",
-   "amtA": 106.018593148523,
-   "amtB": 2464909.0981872645,
-   "depthUsd": 184868.18236404486
+   "amtA": 105.88641912283036,
+   "amtB": 2468112.447556561,
+   "depthUsd": 185108.43356674208
   },
   {
    "tokenA": "WBTC",
@@ -108,9 +108,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xdC9232E2Df177d7a12FdFf6EcBAb114E2231198D",
-   "amtA": 2.90551633,
-   "amtB": 93.35331897352059,
-   "depthUsd": 178584.89919634486
+   "amtA": 2.89811668,
+   "amtB": 93.59502350144166,
+   "depthUsd": 179047.2799582579
   },
   {
    "tokenA": "LINK",
@@ -119,31 +119,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0x3dC10D7Bfb94eeB009203E84a653E5764F71771d",
-   "amtA": 35167.919734121766,
-   "amtB": 88.07657575836947,
-   "depthUsd": 168490.48942576078
-  },
-  {
-   "tokenA": "DAI",
-   "tokenB": "USDC.e",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0xf04adBF75cDFc5eD26eeA4bbbb991DB002036Bdd",
-   "amtA": 150481.02608841364,
-   "amtB": 150153.2134,
-   "depthUsd": 150153.2134
-  },
-  {
-   "tokenA": "USDC.e",
-   "tokenB": "WETH",
-   "venue": "uniV3",
-   "feeLabel": "0.05%",
-   "fee": 500,
-   "pool": "0x45dDa9cb7c25131DF268515131f647d726f50608",
-   "amtA": 144530.108157,
-   "amtB": 230.61770910081208,
-   "depthUsd": 144530.108157
+   "amtA": 35437.7335536386,
+   "amtB": 88.23152729117004,
+   "depthUsd": 168786.9117080083
   },
   {
    "tokenA": "AAVE",
@@ -152,9 +130,31 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x2aCeda63B5e958c45bd27d916ba701BC1DC08F7a",
-   "amtA": 2100.3836019104197,
-   "amtB": 74.01806101318613,
-   "depthUsd": 141596.55071822504
+   "amtA": 1955.3070633230498,
+   "amtB": 82.81095602043008,
+   "depthUsd": 158417.35886708274
+  },
+  {
+   "tokenA": "DAI",
+   "tokenB": "USDC.e",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0xf04adBF75cDFc5eD26eeA4bbbb991DB002036Bdd",
+   "amtA": 150481.0208737339,
+   "amtB": 150153.196206,
+   "depthUsd": 150153.196206
+  },
+  {
+   "tokenA": "USDC.e",
+   "tokenB": "WETH",
+   "venue": "uniV3",
+   "feeLabel": "0.05%",
+   "fee": 500,
+   "pool": "0x45dDa9cb7c25131DF268515131f647d726f50608",
+   "amtA": 145009.189218,
+   "amtB": 230.30922277403334,
+   "depthUsd": 145009.189218
   },
   {
    "tokenA": "LINK",
@@ -163,9 +163,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x3e31AB7f37c048FC6574189135D108df80F0ea26",
-   "amtA": 15454.635924149483,
-   "amtB": 70.57974054109526,
-   "depthUsd": 135019.04365511524
+   "amtA": 15322.425418341103,
+   "amtB": 71.2806350751272,
+   "depthUsd": 136359.85489871833
   },
   {
    "tokenA": "DAI",
@@ -174,9 +174,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x59153f27eeFE07E5eCE4f9304EBBa1DA6F53CA88",
-   "amtA": 133301.4977022135,
-   "amtB": 133289.505205,
-   "depthUsd": 133289.505205
+   "amtA": 133337.2861671449,
+   "amtB": 133259.082368,
+   "depthUsd": 133259.082368
   },
   {
    "tokenA": "WBTC",
@@ -185,9 +185,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xE62Ec2e799305E0D367b0Cc3ee2CdA135bF89816",
-   "amtA": 2.07079037,
-   "amtB": 66.53437739771269,
-   "depthUsd": 127280.26396182436
+   "amtA": 2.06645038,
+   "amtB": 66.67652971168026,
+   "depthUsd": 127552.20133844434
   },
   {
    "tokenA": "USDC",
@@ -196,9 +196,9 @@
    "feeLabel": "0.01%",
    "fee": 100,
    "pool": "0xD36ec33c8bed5a9F7B6630855f1533455b98a418",
-   "amtA": 116320.352885,
-   "amtB": 113070.34578,
-   "depthUsd": 113070.34578
+   "amtA": 112343.831977,
+   "amtB": 117052.050184,
+   "depthUsd": 112343.831977
   },
   {
    "tokenA": "USDC.e",
@@ -207,9 +207,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x1b0585Fc8195fc04a46A365E670024Dfb63a960C",
-   "amtA": 92024.714357,
-   "amtB": 143.68122369952076,
-   "depthUsd": 92024.714357
+   "amtA": 93310.063234,
+   "amtB": 142.89418032014777,
+   "depthUsd": 93310.063234
   },
   {
    "tokenA": "DAI",
@@ -218,9 +218,9 @@
    "feeLabel": "dyn",
    "fee": 0,
    "pool": "0xBC8f3da0bd42E1F2509cd8671Ce7c7E5f7fd39c8",
-   "amtA": 88303.73615802056,
-   "amtB": 110845.365651,
-   "depthUsd": 88303.73615802056
+   "amtA": 85100.26008000747,
+   "amtB": 114049.093184,
+   "depthUsd": 85100.26008000747
   },
   {
    "tokenA": "DAI",
@@ -229,9 +229,9 @@
    "feeLabel": "0.01%",
    "fee": 100,
    "pool": "0x4646E8A5e1d14E2DA01577822D6346c7883C6890",
-   "amtA": 86742.3510199492,
-   "amtB": 81291.96928,
-   "depthUsd": 81291.96928
+   "amtA": 86799.59192136861,
+   "amtB": 81234.73697,
+   "depthUsd": 81234.73697
   },
   {
    "tokenA": "SAND",
@@ -240,9 +240,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x369582d2010B6eD950B571F4101e3bB9b554876F",
-   "amtA": 2157253.9387664553,
-   "amtB": 999243.1358779217,
-   "depthUsd": 74943.23519084413
+   "amtA": 2149278.282119403,
+   "amtB": 1002978.6946286596,
+   "depthUsd": 75223.40209714948
   },
   {
    "tokenA": "USDC.e",
@@ -251,9 +251,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0xeEF1A9507B3D505f0062f2be9453981255b503c8",
-   "amtA": 70767.793234,
-   "amtB": 7.02354613,
-   "depthUsd": 70767.793234
+   "amtA": 74100.087502,
+   "amtB": 6.95311884,
+   "depthUsd": 74100.087502
   },
   {
    "tokenA": "USDC.e",
@@ -262,9 +262,9 @@
    "feeLabel": "0.01%",
    "fee": 100,
    "pool": "0x8CFaab34f5159abf9C35587AC40d09a05dC94765",
-   "amtA": 67822.216617,
-   "amtB": 77691.599125,
-   "depthUsd": 67822.216617
+   "amtA": 67506.360723,
+   "amtB": 78008.155382,
+   "depthUsd": 67506.360723
   },
   {
    "tokenA": "DAI",
@@ -273,9 +273,9 @@
    "feeLabel": "0.01%",
    "fee": 100,
    "pool": "0x5645dCB64c059aa11212707fbf4E7F984440a8Cf",
-   "amtA": 69760.34680771363,
-   "amtB": 65918.745408,
-   "depthUsd": 65918.745408
+   "amtA": 68812.30613657896,
+   "amtB": 66866.890298,
+   "depthUsd": 66866.890298
   },
   {
    "tokenA": "AAVE",
@@ -284,31 +284,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x2813D43463C374a680f235c428FB1D7f08dE0B69",
-   "amtA": 580.0053559781705,
-   "amtB": 33.9133352973645,
-   "depthUsd": 64876.21042385828
-  },
-  {
-   "tokenA": "WETH",
-   "tokenB": "WPOL",
-   "venue": "uniV3",
-   "feeLabel": "0.05%",
-   "fee": 500,
-   "pool": "0x86f1d8390222A3691C28938eC7404A1661E618e0",
-   "amtA": 32.03110650721844,
-   "amtB": 1110528.5059839473,
-   "depthUsd": 61275.50674830887
-  },
-  {
-   "tokenA": "USDT",
-   "tokenB": "WETH",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0xF6422B997c7F54D1c6a6e103bcb1499EeA0a7046",
-   "amtA": 60932.685833,
-   "amtB": 41.92692159742188,
-   "depthUsd": 60932.685833
+   "amtA": 574.1909461667457,
+   "amtB": 34.25846383522101,
+   "depthUsd": 65536.4413167778
   },
   {
    "tokenA": "USDC",
@@ -317,9 +295,31 @@
    "feeLabel": "dyn",
    "fee": 0,
    "pool": "0x0e3Eb2C75Bd7dD0e12249d96b1321d9570764D77",
-   "amtA": 66258.264689,
-   "amtB": 60893.599644,
-   "depthUsd": 60893.599644
+   "amtA": 65945.941553,
+   "amtB": 61206.555714,
+   "depthUsd": 61206.555714
+  },
+  {
+   "tokenA": "USDT",
+   "tokenB": "WETH",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0xF6422B997c7F54D1c6a6e103bcb1499EeA0a7046",
+   "amtA": 61029.891875,
+   "amtB": 41.865744735576506,
+   "depthUsd": 61029.891875
+  },
+  {
+   "tokenA": "WETH",
+   "tokenB": "WPOL",
+   "venue": "uniV3",
+   "feeLabel": "0.05%",
+   "fee": 500,
+   "pool": "0x86f1d8390222A3691C28938eC7404A1661E618e0",
+   "amtA": 31.47528015811998,
+   "amtB": 1161401.8955128072,
+   "depthUsd": 60212.210942483514
   },
   {
    "tokenA": "USDC",
@@ -328,9 +328,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0xA4D8c89f0c20efbe54cBa9e7e7a7E509056228D9",
-   "amtA": 57196.465611,
-   "amtB": 138.5673416854476,
-   "depthUsd": 57196.465611
+   "amtA": 57787.003292,
+   "amtB": 138.18948768259105,
+   "depthUsd": 57787.003292
   },
   {
    "tokenA": "USDC.e",
@@ -339,9 +339,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xF6a637525402643B0654a54bEAd2Cb9A83C8B498",
-   "amtA": 56690.54201,
-   "amtB": 1.21453863,
-   "depthUsd": 56690.54201
+   "amtA": 56882.882576,
+   "amtB": 1.21062235,
+   "depthUsd": 56882.882576
   },
   {
    "tokenA": "USDT",
@@ -350,9 +350,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x4CcD010148379ea531D6C587CfDd60180196F9b1",
-   "amtA": 51095.694624,
-   "amtB": 196.65600857381602,
-   "depthUsd": 51095.694624
+   "amtA": 51628.060671,
+   "amtB": 196.31242274794698,
+   "depthUsd": 51628.060671
   },
   {
    "tokenA": "DAI",
@@ -361,20 +361,9 @@
    "feeLabel": "0.01%",
    "fee": 100,
    "pool": "0x254aa3A898071D6A2dA0DB11dA73b02B4646078F",
-   "amtA": 59335.72708546949,
-   "amtB": 49778.598445,
-   "depthUsd": 49778.598445
-  },
-  {
-   "tokenA": "UNI",
-   "tokenB": "WETH",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x357faF5843c7FD7fb4E34FBEabDAc16eabE8a5bc",
-   "amtA": 16013.8684490263,
-   "amtB": 25.92548659553805,
-   "depthUsd": 49595.45585726429
+   "amtA": 58848.04564314187,
+   "amtB": 50146.042894,
+   "depthUsd": 50146.042894
   },
   {
    "tokenA": "USDT",
@@ -383,9 +372,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xc2755915a85C6f6c1C0F3a86ac8C058F11Caa9C9",
-   "amtA": 48598.973371,
-   "amtB": 33.44313602424629,
-   "depthUsd": 48598.973371
+   "amtA": 48692.867026,
+   "amtB": 33.38324395876232,
+   "depthUsd": 48692.867026
   },
   {
    "tokenA": "USDT",
@@ -394,9 +383,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x604229c960e5CACF2aaEAc8Be68Ac07BA9dF81c3",
-   "amtA": 47835.276094,
-   "amtB": 766881.2188623702,
-   "depthUsd": 47835.276094
+   "amtA": 47791.899919,
+   "amtB": 767930.128861659,
+   "depthUsd": 47791.899919
   },
   {
    "tokenA": "LINK",
@@ -405,9 +394,20 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x74D23F21F780CA26B47Db16B0504F2e3832b9321",
-   "amtA": 4756.3858978076705,
-   "amtB": 24.8642706744412,
-   "depthUsd": 47565.349800206015
+   "amtA": 4749.3777140787215,
+   "amtB": 24.901336746923366,
+   "depthUsd": 47636.257196864404
+  },
+  {
+   "tokenA": "UNI",
+   "tokenB": "WETH",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x357faF5843c7FD7fb4E34FBEabDAc16eabE8a5bc",
+   "amtA": 15613.320975255094,
+   "amtB": 24.822007889823333,
+   "depthUsd": 47484.50109323204
   },
   {
    "tokenA": "WETH",
@@ -416,9 +416,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xc4e595acDD7d12feC385E5dA5D43160e8A0bAC0E",
-   "amtA": 25.588760952999976,
-   "amtB": 595261.9942363629,
-   "depthUsd": 44644.64956772722
+   "amtA": 25.548061880221663,
+   "amtB": 596250.968447908,
+   "depthUsd": 44718.822633593096
   },
   {
    "tokenA": "USDC.e",
@@ -427,9 +427,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x34965ba0ac2451A34a0471F04CCa3F990b8dea27",
-   "amtA": 43865.975271,
-   "amtB": 30.23192174512288,
-   "depthUsd": 43865.975271
+   "amtA": 43964.025081,
+   "amtB": 30.168762439889115,
+   "depthUsd": 43964.025081
   },
   {
    "tokenA": "WBTC",
@@ -438,9 +438,9 @@
    "feeLabel": "dyn",
    "fee": 0,
    "pool": "0xAC4494e30a85369e332BDB5230d6d694d4259DbC",
-   "amtA": 0.68255765,
-   "amtB": 24.677665040846136,
-   "depthUsd": 43001.13195
+   "amtA": 0.66695565,
+   "amtB": 25.188216668657116,
+   "depthUsd": 42018.20595
   },
   {
    "tokenA": "WETH",
@@ -449,9 +449,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0xf1A12338D39Fc085D8631E1A745B5116BC9b2A32",
-   "amtA": 21.60096935431708,
-   "amtB": 1111816.8782799384,
-   "depthUsd": 41322.654374808575
+   "amtA": 21.50518058870094,
+   "amtB": 1114225.1120146494,
+   "depthUsd": 41139.4104661849
   },
   {
    "tokenA": "LINK",
@@ -460,20 +460,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x5cA6CA6c3709E1E6CFe74a50Cf6B2B6BA2Dadd67",
-   "amtA": 3922.924351116654,
-   "amtB": 20.507360974479223,
-   "depthUsd": 39230.581544178756
-  },
-  {
-   "tokenA": "USDC",
-   "tokenB": "WBTC",
-   "venue": "uniV3",
-   "feeLabel": "0.05%",
-   "fee": 500,
-   "pool": "0x32FAE204835e08b9374493d6B4628FD1F87DD045",
-   "amtA": 37680.888377,
-   "amtB": 0.83081432,
-   "depthUsd": 37680.888377
+   "amtA": 3917.527145201737,
+   "amtB": 20.535968220088016,
+   "depthUsd": 39285.30720502837
   },
   {
    "tokenA": "WETH",
@@ -482,9 +471,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x167384319B41F7094e62f7506409Eb38079AbfF8",
-   "amtA": 19.55467676786135,
-   "amtB": 1127953.1888962886,
-   "depthUsd": 37408.096656918766
+   "amtA": 19.525582942504702,
+   "amtB": 1128694.239197836,
+   "depthUsd": 37352.44016901149
   },
   {
    "tokenA": "USDC.e",
@@ -493,9 +482,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xcd353F79d9FADe311fC3119B841e1f456b54e858",
-   "amtA": 36414.480535,
-   "amtB": 584467.6009476609,
-   "depthUsd": 36414.480535
+   "amtA": 36437.539035,
+   "amtB": 584142.4316127308,
+   "depthUsd": 36437.539035
   },
   {
    "tokenA": "USDC.e",
@@ -504,9 +493,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x0e44cEb592AcFC5D3F09D996302eB4C499ff8c10",
-   "amtA": 36255.622912,
-   "amtB": 30.99635165280115,
-   "depthUsd": 36255.622912
+   "amtA": 36417.405993,
+   "amtB": 30.891734442851394,
+   "depthUsd": 36417.405993
   },
   {
    "tokenA": "USDC.e",
@@ -515,9 +504,9 @@
    "feeLabel": "dyn",
    "fee": 0,
    "pool": "0x7B925e617aefd7FB3a93Abe3a701135D7a1Ba710",
-   "amtA": 34961.120453,
-   "amtB": 39823.006818,
-   "depthUsd": 34961.120453
+   "amtA": 34948.025479,
+   "amtB": 39836.353902,
+   "depthUsd": 34948.025479
   },
   {
    "tokenA": "DAI",
@@ -526,20 +515,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x6FF62bfb8c12109E8000935A6De54daD83a4f39f",
-   "amtA": 34619.52944937655,
-   "amtB": 23.8871736582945,
-   "depthUsd": 34619.52944937655
-  },
-  {
-   "tokenA": "GHST",
-   "tokenB": "USDC.e",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x096C5CCb33cFc5732Bcd1f3195C13dBeFC4c82f4",
-   "amtA": 717603.6122921971,
-   "amtB": 33206.376378,
-   "depthUsd": 33206.376378
+   "amtA": 34694.738684480486,
+   "amtB": 23.83784214361048,
+   "depthUsd": 34694.738684480486
   },
   {
    "tokenA": "LINK",
@@ -548,20 +526,20 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x79E4240E33C121402dfc9009dE266356c91f241d",
-   "amtA": 20134.5189530103,
-   "amtB": 32591.083993,
-   "depthUsd": 32591.083993
+   "amtA": 20112.030768944394,
+   "amtB": 34281.118377,
+   "depthUsd": 34281.118377
   },
   {
-   "tokenA": "USDC.e",
-   "tokenB": "WETH",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0x55CAaBB0d2b704FD0eF8192A7E35D8837e678207",
-   "amtA": 28951.520403,
-   "amtB": 40.93999365414099,
-   "depthUsd": 28951.520403
+   "tokenA": "GHST",
+   "tokenB": "USDC.e",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x096C5CCb33cFc5732Bcd1f3195C13dBeFC4c82f4",
+   "amtA": 717590.5992075198,
+   "amtB": 33207.265284,
+   "depthUsd": 33207.265284
   },
   {
    "tokenA": "AAVE",
@@ -570,9 +548,20 @@
    "feeLabel": "1.00%",
    "fee": 10000,
    "pool": "0xfaE91e08188332ED6Ea09b314BBE3FC6cD1432C1",
-   "amtA": 385.69216975899843,
-   "amtB": 2611.739031902117,
-   "depthUsd": 28729.12935092329
+   "amtA": 355.2803556317675,
+   "amtB": 2956.20585279651,
+   "depthUsd": 32518.26438076161
+  },
+  {
+   "tokenA": "USDC.e",
+   "tokenB": "WETH",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0x55CAaBB0d2b704FD0eF8192A7E35D8837e678207",
+   "amtA": 29990.293642,
+   "amtB": 40.25885555360829,
+   "depthUsd": 29990.293642
   },
   {
    "tokenA": "USDC.e",
@@ -581,9 +570,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0xA374094527e1673A86dE625aa59517c5dE346d32",
-   "amtA": 27488.75041,
-   "amtB": 1344149.1934963204,
-   "depthUsd": 27488.75041
+   "amtA": 27499.508532,
+   "amtB": 1343992.7208454187,
+   "depthUsd": 27499.508532
   },
   {
    "tokenA": "USDC",
@@ -592,86 +581,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x19C5505638383337D2972Ce68B493aD78E315147",
-   "amtA": 26209.845439,
-   "amtB": 14.862013272097178,
-   "depthUsd": 26209.845439
-  },
-  {
-   "tokenA": "WBTC",
-   "tokenB": "WETH",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0xfe343675878100b344802A6763fd373fDeed07A4",
-   "amtA": 0.4152828,
-   "amtB": 108.20082277139575,
-   "depthUsd": 26162.8164
-  },
-  {
-   "tokenA": "AAVE",
-   "tokenB": "WPOL",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0xa9077cDB3D13F45B8B9d87C43E11bCe0e73d8631",
-   "amtA": 181.8928548735209,
-   "amtB": 610497.8859574554,
-   "depthUsd": 25464.999682292924
-  },
-  {
-   "tokenA": "WETH",
-   "tokenB": "WPOL",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0x479e1B71A702a595e19b6d5932CD5c863ab57ee0",
-   "amtA": 12.953392538542467,
-   "amtB": 450860.46250193025,
-   "depthUsd": 24779.83992623174
-  },
-  {
-   "tokenA": "USDC",
-   "tokenB": "WBTC",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0xe6Ba22265AeFe9dC392F544437ACCe2AEdF8ef36",
-   "amtA": 24034.609206,
-   "amtB": 2.72478331,
-   "depthUsd": 24034.609206
-  },
-  {
-   "tokenA": "DAI",
-   "tokenB": "WETH",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x4A35582a710E1F4b2030A3F826DA20BfB6703C09",
-   "amtA": 23225.96785455824,
-   "amtB": 16.01205598427218,
-   "depthUsd": 23225.96785455824
-  },
-  {
-   "tokenA": "AAVE",
-   "tokenB": "WETH",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x90bc3E68Ba8393a3Bf2D79309365089975341a43",
-   "amtA": 199.7937134683613,
-   "amtB": 11.679223459025756,
-   "depthUsd": 22342.35447711627
-  },
-  {
-   "tokenA": "DAI",
-   "tokenB": "USDC.e",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0xe7E0eB9F6bCcCfe847fDf62a3628319a092F11a2",
-   "amtA": 19406.366689233608,
-   "amtB": 25676.423008,
-   "depthUsd": 19406.366689233608
+   "amtA": 26210.70569,
+   "amtB": 14.861439993997799,
+   "depthUsd": 26210.70569
   },
   {
    "tokenA": "USDT",
@@ -680,9 +592,86 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0xBB98B3D2b18aeF63a3178023A920971cf5F29bE4",
-   "amtA": 19309.896243,
-   "amtB": 104.3811063019522,
-   "depthUsd": 19309.896243
+   "amtA": 25706.12238,
+   "amtB": 106.92246768210751,
+   "depthUsd": 25706.12238
+  },
+  {
+   "tokenA": "USDC",
+   "tokenB": "WBTC",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0xe6Ba22265AeFe9dC392F544437ACCe2AEdF8ef36",
+   "amtA": 25218.604384,
+   "amtB": 2.73409449,
+   "depthUsd": 25218.604384
+  },
+  {
+   "tokenA": "WBTC",
+   "tokenB": "WETH",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0xfe343675878100b344802A6763fd373fDeed07A4",
+   "amtA": 0.39248239,
+   "amtB": 108.94554811541228,
+   "depthUsd": 24726.39057
+  },
+  {
+   "tokenA": "WETH",
+   "tokenB": "WPOL",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0x479e1B71A702a595e19b6d5932CD5c863ab57ee0",
+   "amtA": 12.741967576140972,
+   "amtB": 455846.4565726711,
+   "depthUsd": 24375.383973157677
+  },
+  {
+   "tokenA": "DAI",
+   "tokenB": "WETH",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x4A35582a710E1F4b2030A3F826DA20BfB6703C09",
+   "amtA": 23263.361429592936,
+   "amtB": 15.987824031645367,
+   "depthUsd": 23263.361429592936
+  },
+  {
+   "tokenA": "AAVE",
+   "tokenB": "WPOL",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0xa9077cDB3D13F45B8B9d87C43E11bCe0e73d8631",
+   "amtA": 162.11278602003708,
+   "amtB": 637919.3214834268,
+   "depthUsd": 22695.79004280519
+  },
+  {
+   "tokenA": "AAVE",
+   "tokenB": "WETH",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x90bc3E68Ba8393a3Bf2D79309365089975341a43",
+   "amtA": 197.73607196937323,
+   "amtB": 11.80127408185416,
+   "depthUsd": 22575.837318587008
+  },
+  {
+   "tokenA": "DAI",
+   "tokenB": "USDC.e",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0xe7E0eB9F6bCcCfe847fDf62a3628319a092F11a2",
+   "amtA": 18538.02115254266,
+   "amtB": 26544.846197,
+   "depthUsd": 18538.02115254266
   },
   {
    "tokenA": "USDC",
@@ -691,9 +680,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0xB6e57ed85c4c9dbfEF2a68711e9d6f36c56e0FcB",
-   "amtA": 18585.161318,
-   "amtB": 1539878.848515071,
-   "depthUsd": 18585.161318
+   "amtA": 17893.401608,
+   "amtB": 1535940.8267841467,
+   "depthUsd": 17893.401608
   },
   {
    "tokenA": "WETH",
@@ -702,9 +691,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0x993dEfDE3E6eF50610eB6D994823dc82565Ad3Ba",
-   "amtA": 9.394314151890098,
-   "amtB": 7.436503336669136,
-   "depthUsd": 17178.322707705705
+   "amtA": 9.337625668040788,
+   "amtB": 7.482070976276704,
+   "depthUsd": 17283.58395519919
   },
   {
    "tokenA": "CRV",
@@ -713,9 +702,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x396E655C309676cAF0acf4607a868e0CDed876dB",
-   "amtA": 91414.22151852123,
-   "amtB": 8.147467737183128,
-   "depthUsd": 15586.105781231325
+   "amtA": 91543.57059972495,
+   "amtB": 8.136578671857862,
+   "depthUsd": 15565.27499926409
   },
   {
    "tokenA": "DAI",
@@ -724,53 +713,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xCD578F016888B57F1b1e3f887f392F0159E26747",
-   "amtA": 15200.638826843486,
-   "amtB": 15222.350675,
-   "depthUsd": 15200.638826843486
-  },
-  {
-   "tokenA": "LINK",
-   "tokenB": "WPOL",
-   "venue": "uniV3",
-   "feeLabel": "0.05%",
-   "fee": 500,
-   "pool": "0x0A28C2F5E0E8463E047C203F00F649812aE67E4f",
-   "amtA": 1345.2245355661407,
-   "amtB": 366391.8716199176,
-   "depthUsd": 14797.469891227547
-  },
-  {
-   "tokenA": "USDC.e",
-   "tokenB": "WBTC",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x847b64f9d3A95e977D157866447a5C0A5dFa0Ee5",
-   "amtA": 19396.956653,
-   "amtB": 0.22179745,
-   "depthUsd": 13973.23935
-  },
-  {
-   "tokenA": "USDC",
-   "tokenB": "USDC.e",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0xEecB5Db986c20a8C88D8332E7e252A9671565751",
-   "amtA": 13872.923533,
-   "amtB": 13884.90135,
-   "depthUsd": 13872.923533
-  },
-  {
-   "tokenA": "USDT",
-   "tokenB": "WETH",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0x9CEff2F5138fC59eB925d270b8A7A9C02a1810f2",
-   "amtA": 13624.89759,
-   "amtB": 13.42893393289397,
-   "depthUsd": 13624.89759
+   "amtA": 15200.537325924266,
+   "amtB": 15222.24903,
+   "depthUsd": 15200.537325924266
   },
   {
    "tokenA": "AAVE",
@@ -779,20 +724,64 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0x25FB97799F80433e422f47E75173314e54dAE174",
-   "amtA": 131.96683269996097,
-   "amtB": 7.119188800387124,
-   "depthUsd": 13619.008175140569
+   "amtA": 107.72944777992092,
+   "amtB": 8.55991775457223,
+   "depthUsd": 15082.122689188927
   },
   {
    "tokenA": "LINK",
-   "tokenB": "USDC.e",
+   "tokenB": "WPOL",
+   "venue": "uniV3",
+   "feeLabel": "0.05%",
+   "fee": 500,
+   "pool": "0x0A28C2F5E0E8463E047C203F00F649812aE67E4f",
+   "amtA": 1339.0266961133373,
+   "amtB": 367205.6893178948,
+   "depthUsd": 14729.293657246712
+  },
+  {
+   "tokenA": "USDT",
+   "tokenB": "WETH",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0x9CEff2F5138fC59eB925d270b8A7A9C02a1810f2",
+   "amtA": 14327.172537,
+   "amtB": 12.967536350938468,
+   "depthUsd": 14327.172537
+  },
+  {
+   "tokenA": "USDC",
+   "tokenB": "WBTC",
+   "venue": "uniV3",
+   "feeLabel": "0.05%",
+   "fee": 500,
+   "pool": "0x32FAE204835e08b9374493d6B4628FD1F87DD045",
+   "amtA": 14192.409585,
+   "amtB": 0.81375072,
+   "depthUsd": 14192.409585
+  },
+  {
+   "tokenA": "USDC.e",
+   "tokenB": "WBTC",
    "venue": "uniV3",
    "feeLabel": "0.30%",
    "fee": 3000,
-   "pool": "0x94Ab9E4553fFb839431E37CC79ba8905f45BfBeA",
-   "amtA": 13720.910317150694,
-   "amtB": 12659.460034,
-   "depthUsd": 12659.460034
+   "pool": "0x847b64f9d3A95e977D157866447a5C0A5dFa0Ee5",
+   "amtA": 19402.947753,
+   "amtB": 0.22167678,
+   "depthUsd": 13965.63714
+  },
+  {
+   "tokenA": "USDC",
+   "tokenB": "USDC.e",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0xEecB5Db986c20a8C88D8332E7e252A9671565751",
+   "amtA": 13861.728613,
+   "amtB": 13896.099482,
+   "depthUsd": 13861.728613
   },
   {
    "tokenA": "AAVE",
@@ -801,9 +790,20 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xc42BF5CD16D9eb1E892b66bB32A3892Dcb7bb75C",
-   "amtA": 1136.8085357758418,
-   "amtB": 11596.892758,
-   "depthUsd": 11596.892758
+   "amtA": 1139.235198315571,
+   "amtB": 12997.004605,
+   "depthUsd": 12997.004605
+  },
+  {
+   "tokenA": "LINK",
+   "tokenB": "USDC.e",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x94Ab9E4553fFb839431E37CC79ba8905f45BfBeA",
+   "amtA": 13584.57651996903,
+   "amtB": 12832.527253,
+   "depthUsd": 12832.527253
   },
   {
    "tokenA": "USDC.e",
@@ -818,80 +818,14 @@
   },
   {
    "tokenA": "USDC.e",
-   "tokenB": "WBTC",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0xA5CD8351Cbf30B531C7b11B0D9d3Ff38eA2E280f",
-   "amtA": 10366.651114,
-   "amtB": 0.25180899,
-   "depthUsd": 10366.651114
-  },
-  {
-   "tokenA": "USDC.e",
    "tokenB": "WPOL",
    "venue": "quickV3",
    "feeLabel": "dyn",
    "fee": 0,
    "pool": "0xAE81FAc689A1b4b1e06e7ef4a2ab4CD8aC0A087D",
-   "amtA": 10288.052736,
-   "amtB": 396128.79371407616,
-   "depthUsd": 10288.052736
-  },
-  {
-   "tokenA": "WBTC",
-   "tokenB": "WPOL",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x642F28a89fa9d0Fa30e664F71804Bfdd7341D21f",
-   "amtA": 0.16271814,
-   "amtB": 141882.70689095568,
-   "depthUsd": 10251.24282
-  },
-  {
-   "tokenA": "USDC",
-   "tokenB": "WETH",
-   "venue": "quickV2",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x7bAF833f82BB1971f99A5a5d84bED1d5D0dEDD70",
-   "amtA": 10010.579383,
-   "amtB": 6.907918207215276,
-   "depthUsd": 10010.579383
-  },
-  {
-   "tokenA": "LINK",
-   "tokenB": "WETH",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0xAb52931301078E2405c3a3EBB86e11ad0dFD2CfD",
-   "amtA": 883.090819999463,
-   "amtB": 5.576644664083883,
-   "depthUsd": 9713.999019994091
-  },
-  {
-   "tokenA": "CRV",
-   "tokenB": "WPOL",
-   "venue": "uniV3",
-   "feeLabel": "0.30%",
-   "fee": 3000,
-   "pool": "0x4D05f2A005e6F36633778416764E82d1D12E7fbb",
-   "amtA": 51660.75903078269,
-   "amtB": 126414.40157601587,
-   "depthUsd": 9481.08011820119
-  },
-  {
-   "tokenA": "USDC",
-   "tokenB": "WPOL",
-   "venue": "quickV3",
-   "feeLabel": "dyn",
-   "fee": 0,
-   "pool": "0x6669B4706cC152F359e947BCa68E263A87c52634",
-   "amtA": 9139.62857,
-   "amtB": 305700.5818326281,
-   "depthUsd": 9139.62857
+   "amtA": 10290.890586,
+   "amtB": 396087.76083139726,
+   "depthUsd": 10290.890586
   },
   {
    "tokenA": "AAVE",
@@ -900,20 +834,64 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x20fB28b6209eD80eeE40894BAA9a199C07B03e55",
-   "amtA": 1725.0989038521257,
-   "amtB": 8876.868345,
-   "depthUsd": 8876.868345
+   "amtA": 1709.582416679796,
+   "amtB": 10228.506319,
+   "depthUsd": 10228.506319
   },
   {
-   "tokenA": "GHST",
+   "tokenA": "USDC",
    "tokenB": "WETH",
    "venue": "quickV2",
    "feeLabel": "0.30%",
    "fee": 3000,
-   "pool": "0xcCB9d2100037f1253e6C1682AdF7dC9944498AFF",
-   "amtA": 142047.4487590464,
-   "amtB": 4.552633564553917,
-   "depthUsd": 8709.188008991643
+   "pool": "0x7bAF833f82BB1971f99A5a5d84bED1d5D0dEDD70",
+   "amtA": 10040.195099,
+   "amtB": 6.888622485343722,
+   "depthUsd": 10040.195099
+  },
+  {
+   "tokenA": "LINK",
+   "tokenB": "WETH",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0xAb52931301078E2405c3a3EBB86e11ad0dFD2CfD",
+   "amtA": 876.5258604321527,
+   "amtB": 5.611562152570457,
+   "depthUsd": 9641.78446475368
+  },
+  {
+   "tokenA": "WBTC",
+   "tokenB": "WPOL",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x642F28a89fa9d0Fa30e664F71804Bfdd7341D21f",
+   "amtA": 0.15227604,
+   "amtB": 149874.09226854405,
+   "depthUsd": 9593.39052
+  },
+  {
+   "tokenA": "CRV",
+   "tokenB": "WPOL",
+   "venue": "uniV3",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0x4D05f2A005e6F36633778416764E82d1D12E7fbb",
+   "amtA": 51638.407700915006,
+   "amtB": 126511.39316045924,
+   "depthUsd": 9488.354487034443
+  },
+  {
+   "tokenA": "USDC",
+   "tokenB": "WPOL",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0x6669B4706cC152F359e947BCa68E263A87c52634",
+   "amtA": 9171.291829,
+   "amtB": 305208.03371652996,
+   "depthUsd": 9171.291829
   },
   {
    "tokenA": "USDT",
@@ -922,9 +900,20 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x33016DF701b323c33cc027146c6a9e0997B2a923",
-   "amtA": 8647.18424,
-   "amtB": 1.48805419,
-   "depthUsd": 8647.18424
+   "amtA": 8958.164622,
+   "amtB": 1.48260175,
+   "depthUsd": 8958.164622
+  },
+  {
+   "tokenA": "GHST",
+   "tokenB": "WETH",
+   "venue": "quickV2",
+   "feeLabel": "0.30%",
+   "fee": 3000,
+   "pool": "0xcCB9d2100037f1253e6C1682AdF7dC9944498AFF",
+   "amtA": 142397.93463790693,
+   "amtB": 4.541619394997015,
+   "depthUsd": 8688.11790262929
   },
   {
    "tokenA": "UNI",
@@ -933,9 +922,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x7f9121B4f4E040fd066e9Dc5C250Cf9B4338D5BC",
-   "amtA": 1960.4533168573723,
-   "amtB": 256637.1762107034,
-   "depthUsd": 8625.994594172438
+   "amtA": 1954.2792292891006,
+   "amtB": 257100.6131904324,
+   "depthUsd": 8598.828608872043
   },
   {
    "tokenA": "DAI",
@@ -949,15 +938,26 @@
    "depthUsd": 8198.494373
   },
   {
+   "tokenA": "USDC.e",
+   "tokenB": "WBTC",
+   "venue": "quickV3",
+   "feeLabel": "dyn",
+   "fee": 0,
+   "pool": "0xA5CD8351Cbf30B531C7b11B0D9d3Ff38eA2E280f",
+   "amtA": 7752.655098,
+   "amtB": 0.30347866,
+   "depthUsd": 7752.655098
+  },
+  {
    "tokenA": "GHST",
    "tokenB": "WPOL",
    "venue": "sushiV2",
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xf69e93771F11AECd8E554aA165C3Fe7fd811530c",
-   "amtA": 137060.4406198558,
-   "amtB": 102171.54880739839,
-   "depthUsd": 7662.866160554879
+   "amtA": 137046.1221781071,
+   "amtB": 102184.5276313197,
+   "depthUsd": 7663.8395723489775
   },
   {
    "tokenA": "USDC",
@@ -977,9 +977,9 @@
    "feeLabel": "0.05%",
    "fee": 500,
    "pool": "0x3F5228d0e7D75467366be7De2c31D0d098bA2C23",
-   "amtA": 6789.258667,
-   "amtB": 79889.33942,
-   "depthUsd": 6789.258667
+   "amtA": 6798.02182,
+   "amtB": 79877.865579,
+   "depthUsd": 6798.02182
   },
   {
    "tokenA": "UNI",
@@ -988,9 +988,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0xF7135272a5584Eb116f5a77425118a8B4A2ddfDb",
-   "amtA": 1399.357064994795,
-   "amtB": 3.8951612672778513,
-   "depthUsd": 6157.171085977098
+   "amtA": 1397.5257027413575,
+   "amtB": 3.9003047502322854,
+   "depthUsd": 6149.113092061973
   },
   {
    "tokenA": "USDT",
@@ -999,9 +999,9 @@
    "feeLabel": "dyn",
    "fee": 0,
    "pool": "0x5b41EEDCfC8e0AE47493d4945Aa1AE4fe05430ff",
-   "amtA": 5951.0379,
-   "amtB": 155312.52615657693,
-   "depthUsd": 5951.0379
+   "amtA": 5992.233926,
+   "amtB": 154696.0543781343,
+   "depthUsd": 5992.233926
   },
   {
    "tokenA": "AAVE",
@@ -1010,9 +1010,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x141688f5EAB27CBa15b5588f011bdEfc25F9Eae6",
-   "amtA": 65.41765164366751,
-   "amtB": 0.08430645,
-   "depthUsd": 5311.30635
+   "amtA": 62.500413982804915,
+   "amtB": 0.08967772,
+   "depthUsd": 5649.69636
   },
   {
    "tokenA": "USDT",
@@ -1021,9 +1021,9 @@
    "feeLabel": "0.30%",
    "fee": 3000,
    "pool": "0x55FF76BFFC3Cdd9D5FdbBC2ece4528ECcE45047e",
-   "amtA": 5171.31403,
-   "amtB": 82782.12316637252,
-   "depthUsd": 5171.31403
+   "amtA": 5187.947398,
+   "amtB": 82867.16662592159,
+   "depthUsd": 5187.947398
   },
   {
    "tokenA": "LINK",
